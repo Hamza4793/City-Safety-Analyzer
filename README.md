@@ -1,2 +1,20 @@
-# City-Safety-Analyzer
-This project visualizes monthly and yearly crime closure trends using a small dataset. It helps identify whether crime is being solved quickly and if a city is safe to live in.
+# City Safety Analyzer (Simple)
+Visualize monthly and yearly crime closure rates per city.
+
+## Files
+- dataset.csv — sample crime logs (City, Date, Status=Closed/Open)
+- city_safety_analyzer.py — calculates closure rates and saves charts
+- presentation.pptx — review presentation
+
+## Run Locally
+pip install pandas matplotlib
+python city_safety_analyzer.py
+
+## Run on Google Colab
+!git clone https://github.com/yourusername/city-safety-analyzer.git
+%cd city-safety-analyzer
+!pip install pandas matplotlib
+!python city_safety_analyzer.py
+
+## Alert Rule
+Flags <50% closure rate for quick attention.
