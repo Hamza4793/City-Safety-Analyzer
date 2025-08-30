@@ -1,4 +1,4 @@
-# City Safety Analyzer - Simple Version
+# City Safety Analyzer 
 import pandas as pd
 import matplotlib.pyplot as plt
 
